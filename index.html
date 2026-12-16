@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07041a">
+  <meta name="description" content="Code Quest: um jogo para aprender lógica de programação e algoritmos em 20 fases.">
+  <title>Code Quest: A Jornada do Programador</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234520b8'/%3E%3Crect x='3' y='1' width='26' height='24' rx='6' fill='%237a4dff'/%3E%3Cpath d='m13 8-5 5 5 5M19 8l5 5-5 5' stroke='%23fff' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="cenario" aria-hidden="true"></canvas>
+  <main id="app" tabindex="-1"></main>
+  <div id="transicao" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <canvas id="efeitos" aria-hidden="true"></canvas>
+  <div id="modal-raiz"></div>
+  <div id="avisos" role="status" aria-live="polite"></div>
+  <noscript>Este jogo precisa de JavaScript para funcionar. Ative-o nas configurações do navegador.</noscript>
+
+  <!-- A ordem importa: cada arquivo usa os anteriores. -->
+  <script src="js/interpretador.js"></script>
+  <script src="js/fases.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/cenarios.js"></script>
+  <script src="js/desafios.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
